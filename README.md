@@ -1,1 +1,1 @@
-# terms-and-condition-flagger
+# AI-Terms-and-Condition-Flagger
